@@ -23,15 +23,15 @@
 
 
 ## 5. Restaurant Shelfs
-
-
+* Each logged in user has one restaurant shelf that contains restaurants the user wants to try in the future or has already tried.
+* Logged in users can update restaurant status from want to try to tried.
 
 6. Restaurants
-
+* All users can read restaurants and its menu items
 
 
 7. Production README
-
+*
 
 
 8. Bonus Features
