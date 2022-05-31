@@ -35,3 +35,6 @@
 
 
 8. Bonus Features
+* Cuisine Type
+* Comments for menu items
+* Likes dislikes / stars ratings
