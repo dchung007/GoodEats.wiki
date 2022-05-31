@@ -6,8 +6,8 @@ MVP at least two of the features must use CRUD
 
 GoodEats - Group 5
 
-Recipes - Books (Create, Read, Update, Delete)
-Recipe Shelf - Bookshelves (Create, Read, Update, Delete)
+Restaurant - Books (Create, Read, Update, Delete)
+Restaurant Shelf - Bookshelves (Create, Read, Update, Delete)
 Reviews - Reviews (Create, Read, Update, Delete)
 Tried Status - Read Status (will read, have read, etc.) (Read, Update)
 
