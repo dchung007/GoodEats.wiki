@@ -26,15 +26,22 @@
 * Each logged in user has one restaurant shelf that contains restaurants the user wants to try in the future or has already tried.
 * Logged in users can update restaurant status from want to try to tried.
 
-6. Restaurants
+## 6. Restaurants
 * All users can read restaurants and its menu items
 
 
-7. Production README
-*
+## 7. Production README (will update later)
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
 
 
-8. Bonus Features
+## 8. Bonus Features
 * Cuisine Type
 * Comments for menu items
 * Likes dislikes / stars ratings
