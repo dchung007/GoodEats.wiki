@@ -10,7 +10,7 @@ restaurantShelfId | integer | not null
 restaurantOwnerId | boolean
 created_at | datetime | not null
 updated-at | datetime | not null
-
+* username must have unique values
 
 ## Restaurants
 column name | data type | details
