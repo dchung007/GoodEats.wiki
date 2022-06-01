@@ -4,7 +4,7 @@ Schema of the PostgresQL database
 column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
-username | string | not null,
+username | string | not null, unique
 password | string | not null
 restaurantShelfId | integer | not null
 restaurantOwnerId | boolean
