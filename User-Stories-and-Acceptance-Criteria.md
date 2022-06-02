@@ -64,5 +64,25 @@
 ## Menu Items
 
 **Create Menu Items**
-* As a logged in user with owner authorization, I want to be able to post new menu-items for my restaurant.
-    * When I'm on the ...
+* As a logged in user with owner authorization, I want to be able to post new menu items for my restaurant.
+    * When I'm on the '/restaurant/:id/menuitems' page:
+         * I can click "New Menu Item" and add a new menu item using a form.
+         * I can choose to submit the form or cancel the submission.
+
+**Edit Menu Items**
+* As a logged in user with owner authorization, I want to be able to edit existing menu items for my restaurant.
+    * When I'm on the '/restaurant/:id/menuitems/:id' page:
+         * I can click on "Edit Item" and edit the existing menu item listing using a form that was prepopulated with existing information.
+         * I can choose to submit the changes or cancel the submission.
+
+**Delete Menu Items**
+* As a logged in user with owner authorization, I want to be able to delete existing menu items for my restaurant.
+    * When I'm on the '/restaurant/:id/menuitems/:id' page:
+         * I can click on "Delete Item" and delete the existing menu item.
+         * I can avoid accidental deletion with an extra confirmation dialog.
+
+**Read Menu Items**
+* As an unregistered and unauthorized user, I want to see see the menu items and details for the restaurant.
+    * When I'm on the 'restaurant/:id/menuitems' page:
+         * I can see the listing of all the menu items the restaurant has listed.
+
