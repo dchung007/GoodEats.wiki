@@ -5,8 +5,6 @@
 **General Access**
 * As an unregistered and unauthorized user, I want to be able to browse and search for restaurants. I also want to be able to view menu items for specific restaurants. 
    * When I'm on the '/' page:
-        * I would like to be able to enter a restaurant name in the 
-          search bar.
         * I would like the option to register on GoodEats via a 'Register' link.
    * When I'm on the '/restaurant/:id' page:
         * I would like to be able to browse the restaurant's menu- 
@@ -16,16 +14,27 @@
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
     * When I'm on the '/register' page:
          * I would like to enter my username and password on the form.
-         * I would like GoodEats to log me in upon successful completion of the registration form. Once I register, I would like full access to GoodEats.
+         * I would like GoodEats to log me in upon successful completion of the registration form. Once I register, I would like full access (excluding owner privileges) to GoodEats.
+    * When I'm on the '/register/owner' page:
+         * I would like to enter my username and password on the form.
+         * I would like to enter my restaurant name on the form.
+         * I would like GoodEats to log me in upon successful completion of the registration form. Once I register, I would like owner privileges to GoodEats.
     * If I enter invalid data on the registration form:
          * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 
 **Log in**
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-    * When I'm on the '/login' page:
+**General User Login**
+* As a registered and unauthorized user, I want to be able to log in to the website as a general user via a log-in form.
+    * When I click on 'Login As User' on '/login' page
          * I would like to be able to enter my username and password on a form.
-         * I would like the website to log me in upon successful completion of the log-in form. Once logged in, I would like full access to GoodEats.
-     * When I enter invalid data on the log-in form:
+         * I would like the website to log me in upon successful completion of the log-in form. Once logged in, I would like full access (excluding owner privileges) to GoodEats.
+
+**Owner User Login**
+* As a registered and unauthorized user, I want to be able to log in to the website as a restaurant owner via a log-in form.
+    * When I click on 'Login As Owner' on '/login' page
+         * I would like to be able to enter my username and password on a form.
+         * I would like the website to log me in upon successful completion of the log-in form. Once logged in, I would like full owner privileges to GoodEats.
+    * When I enter invalid data on the log-in form:
          * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 
 **Demo User**
