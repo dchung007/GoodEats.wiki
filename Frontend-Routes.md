@@ -17,9 +17,9 @@
 
 ## /restaurants
 ### Restaurants page
-#### This page displays all the restaurants that the site has stored. Each restaurant has a link that will take the user to that specific restaurant's page if clicked.
+#### This page displays all the restaurants that the site has stored, as well as a navigation bar with login/signup or logout buttons. Each restaurant has a link that will take the user to that specific restaurant's page if clicked.
 * GET /restaurants
 
 ## /restaurants/:id
 ### Specific restaurant page
-#### This page displays the restaurant's menu-items and reviews, as well as a navigation bar with login/signup or logout buttons.
+#### This page displays the restaurant's menu-items and reviews, as well as a navigation bar with login/signup or logout buttons. If the user is logged in, then there should be add/delete buttons to create reviews for the restaurant/ delete them if the user posted any. If the user is the owner of said restaurant, there should
