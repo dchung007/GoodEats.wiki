@@ -14,11 +14,9 @@
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
     * When I'm on the '/register' page:
          * I would like to enter my username and password on the form.
-         * I would like GoodEats to log me in upon successful completion of the registration form. Once I register, I would like full access (excluding owner privileges) to GoodEats.
-    * When I'm on the '/register/owner' page:
-         * I would like to enter my username and password on the form.
-         * I would like to enter my restaurant name on the form.
-         * I would like GoodEats to log me in upon successful completion of the registration form. Once I register, I would like owner privileges to GoodEats.
+         * I would like to have a role selection menu on the page. If I do not have a restaurant, I would like to have the option of "I do not own a restaurant" to declare my role; otherwise I would be able to select what restaurant I own.
+         * If I do not own a restaurant, I would like GoodEats to log me in upon successful completion of the registration form. Once I register, I would be able to access all functions (excluding owner privileges) to GoodEats. 
+         * If I own a restaurant and would like to get an owner account, I would like to choose what restaurant I own and register as the owner. Once I register, I would be able to have all owner privileges on GoodEats.
     * If I enter invalid data on the registration form:
          * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 
