@@ -22,4 +22,16 @@
 
 ## /restaurants/:id
 ### Specific restaurant page
-#### This page displays the restaurant's menu-items and reviews, as well as a navigation bar with login/signup or logout buttons. If the user is logged in, then there should be add/delete buttons to create reviews for the restaurant/ delete them if the user posted any. If the user is the owner of said restaurant, there should
+#### This page displays the restaurant's menu-items and reviews, as well as a navigation bar with login/signup or logout buttons. There should be a few reviews and menu items showing on the page. There should also be two buttons, one for reviews and one for menu items, that will take the user to those pages, which display lists of either all reviews or all menu items.
+* GET /restaurants/:id
+
+## /reviews
+### Reviews page
+#### This page displays all the reviews for the specific restaurant chosen. If the user is logged in, then there should be an add button that takes the user to a reviews form page where they can create a new review, and a delete button that allows the user to delete only reviews they have posted. There should also be an edit button that will take the user to the review forms page with the fields repopulated with the current review information.
+* GET /reviews
+* DELETE /reviews/:id
+
+## /reviews/:id/edit
+### Edit Reviews
+####  This page displays the edu
+* PATCH/PUT /reviews/:id
