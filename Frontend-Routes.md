@@ -27,11 +27,24 @@
 
 ## /reviews
 ### Reviews page
-#### This page displays all the reviews for the specific restaurant chosen. If the user is logged in, then there should be an add button that takes the user to a reviews form page where they can create a new review, and a delete button that allows the user to delete only reviews they have posted. There should also be an edit button that will take the user to the review forms page with the fields repopulated with the current review information.
+#### This page displays all the reviews for the specific restaurant chosen. If the user is logged in, then there should be an add button that takes the user to a reviews form page where they can create a new review, and a delete button only next to reviews that the user has posted. There should also only be edit buttons next to reviews that only the user posted. These edit buttons will take the user to the review forms page with the fields repopulated with the current review information.
 * GET /reviews
 * DELETE /reviews/:id
 
 ## /reviews/:id/edit
-### Edit Reviews
-####  This page displays the edu
+### Edit Reviews page
+####  This page displays the form to edit a review. Users can only edit reviews they themselves have posted.
 * PATCH/PUT /reviews/:id
+
+
+## /menu-items
+### Menu items page
+#### This page displays all the menu items for the specific restaurant chosen. If the user is logged in and the owner of the specific restaurant, then there should be an add button that allows the owner to create a new menu item dynamically(without re-rendering the page), and a delete button next to all menu items (again, only if the user is an owner). There should also only be edit buttons next to each menu item if the user is an owner. These edit buttons will take the owner user to the menu items forms page with the fields repopulated with the current menu item information.
+* GET /menu-items
+* POST /menu-items
+* DELETE /menu-items/:id
+
+## /menu-items/edit
+### Edit menu items page
+#### This page displays the form to edit a menu item. Only owners of that specific restaurant can edit menu items.
+* PATCH/PUT /menu-items/:id
