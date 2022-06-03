@@ -21,8 +21,8 @@
 * GET /restaurants
 
 ## /restaurants/:id
-### Specific restaurant page
-#### This page displays the restaurant's menu-items and reviews, as well as a navigation bar with login/signup or logout buttons. There should be a few reviews and menu items showing on the page. There should also be two buttons, one for reviews and one for menu items, that will take the user to those pages, which display lists of either all reviews or all menu items.
+### Restaurant page
+#### This page displays a specific restaurant's menu-items and reviews, as well as a navigation bar with login/signup or logout buttons. There should be a few reviews and menu items showing on the page. There should also be two buttons, one for reviews and one for menu items, that will take the user to those pages, which display lists of either all reviews or all menu items.
 * GET /restaurants/:id
 
 ## /reviews
