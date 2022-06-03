@@ -10,7 +10,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 
 ## Menu Items
-* A logged in owner user may delete one of their restaurant listings, removing it from the list of menu items on their own restaurant page without causing a refresh/redirect.
+* A logged in owner user may post new restaurant menu listing, edit one of their restaurant listings, removing it from the list of menu items on their own restaurant page without causing a refresh/redirect.
     * `POST /restaurant/:id/menuitems`
     * `DELETE /restaurant/:id/menuitems/:id`
     * `PUT /restaurant/:id/menuitems/:id`
