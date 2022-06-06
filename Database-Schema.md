@@ -40,6 +40,7 @@ column name | data type | details
 id | integer | not null, primary key
 name | string | not null
 restaurantId | integer | not null
+userId | integer | not null
 status | boolean | not null
 created_at | datetime | not null
 updated-at | datetime | not null
