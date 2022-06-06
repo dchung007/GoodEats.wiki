@@ -17,8 +17,10 @@ column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
 name | string | not null
+ownerId | integer 
 created_at | datetime | not null
 updated-at | datetime | not null
+* ownerId references users.id
 
 ## MenuItems
 column name | data type | details
