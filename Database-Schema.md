@@ -5,7 +5,7 @@ column name | data type | details
 -- | -- | --
 id | integer | not null, primary key
 username | string | not null, unique
-password | string | not null
+password | string.binary | not null
 restaurantShelfId | integer | not null
 restaurantOwnerId | integer | not null
 created_at | datetime | not null
