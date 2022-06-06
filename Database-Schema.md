@@ -7,7 +7,7 @@ id | integer | not null, primary key
 username | string | not null, unique
 password | string | not null
 restaurantShelfId | integer | not null
-restaurantOwnerId | boolean
+restaurantOwnerId | integer | not null
 created_at | datetime | not null
 updated-at | datetime | not null
 * username must have unique values
@@ -20,7 +20,7 @@ name | string | not null
 ownerId | integer 
 created_at | datetime | not null
 updated-at | datetime | not null
-* ownerId references users.id
+* ownerId references users.restaurantOwnerId
 
 ## MenuItems
 column name | data type | details
