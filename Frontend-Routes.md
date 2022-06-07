@@ -30,11 +30,12 @@
 #### This page displays all the reviews for the specific restaurant chosen, as well as a navigation bar with login/signup or logout buttons. If the user is logged in, then there should be an add button that takes the user to a reviews form page where they can create a new review, and a delete button only next to reviews that the user has posted. There should also only be edit buttons next to reviews that only the user posted. These edit buttons will take the user to the review forms page with the fields repopulated with the current review information.
 * GET /reviews
 * DELETE /reviews/:id
+* POST /reviews/new
 
 ## /reviews/:id/edit
 ### Edit Reviews page
 ####  This page displays the form to edit a review. Users can only edit reviews they themselves have posted.
-* PATCH/PUT /reviews/:id
+* PUT /reviews/:id/edit
 
 
 ## /menu-items
