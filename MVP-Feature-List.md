@@ -46,3 +46,4 @@
 * Comments for menu items
 * Likes dislikes / stars ratings
 * Previews only 2 reviews for each restaurant for users that are not authenticated or logged in
+* Images for restaurants
