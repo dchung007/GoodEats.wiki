@@ -6,7 +6,7 @@ column name | data type | details
 id | integer | not null, primary key
 username | string(100) | not null, unique
 password | string.binary | not null
-restaurantOwnerId | integer | not null
+isOwner | boolean | not null
 created_at | datetime | not null
 updated-at | datetime | not null
 * username must have unique values
