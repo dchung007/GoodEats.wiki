@@ -4,9 +4,11 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Reviews
 * A logged in user may delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
-    * `DELETE /restaurant/:id/reviews/:id`
+    * `DELETE /restaurant/:id/reviews/:id(\\d+)`
 
 
 ## Menu Items
-* A logged in owner user may create new restaurant menu listing on their own restaurant page without causing a refresh/redirect.
-    * `POST /restaurant/:id/menuitems`
+* A logged in owner user may edit existing restaurant menu listings on their own restaurant page without causing a refresh/redirect.
+    * `PUT /restaurant/:id(\\d+)/menu-items/:id(\\d+)`
+* A logged in owner user may delete existing restaurant menu listing on their own restaurant page without causing a refresh/redirect.
+    * `DELETE /restaurant/:id(\\d+)/menu-items/:id(\\d+)`
