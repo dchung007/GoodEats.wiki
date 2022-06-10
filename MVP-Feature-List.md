@@ -22,15 +22,11 @@
 * Logged in users with owner 
 
 
-## 5. Restaurant Shelfs
-* Each logged in user has one restaurant shelf that contains restaurants the user wants to try in the future or has already tried.
-* Logged in users can update restaurant status from want to try to tried.
-
-## 6. Restaurants
+## 5. Restaurants
 * All users can read restaurants and its menu items
 
 
-## 7. Production README (will update later)
+## 6. Production README (will update later)
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -41,7 +37,13 @@
 * Code snippets to highlight the best code
 
 
-## 8. Bonus Features
+## 7. Bonus Features
+
+### Restaurant Shelfs
+* Each logged in user has one restaurant shelf that contains restaurants the user wants to try in the future or has already tried.
+* Logged in users can update restaurant status from want to try to tried.
+
+### Other features
 * Cuisine Type
 * Comments for menu items
 * Likes dislikes / stars ratings
