@@ -47,6 +47,6 @@
 * DELETE /menu-items/:id
 
 ## /menu-items/:id(\\d+)
-### Edit menu items page
+### Edit Menu Items page
 #### This page displays the form to edit a menu item. Only owners of that specific restaurant can edit menu items.
 * PATCH/PUT /menu-items/:id(\\d+)
